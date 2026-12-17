@@ -18,11 +18,6 @@ This repository contains eight MATLAB functions and R scripts used in the connec
 | Fig. 5B / Fig. 6E     | `tf_curve_stat.m`                   | `permutest.m`                  |
 | Fig. 5C / Fig. 6F     | `extra_point.m`                     | `lme_demo_stat.R`              |
 | Fig. 5D / Fig. 6G     | `cal_npCGC.m`, `extra_point.m`      | `lme_demo_stat.R`              |
-| Fig. S3               | `tf_curve_stat.m`                   | `permutest.m`                  |
-| Fig. S8A–C            | `conditional_LOSO_decode.m`         | `lme_demo_stat.R`              |
-| Fig. S8D–F            | `subregional_LOSO_decode.m`         | `subregional_LOSO_decode.m`    |
-| Fig. S10 / Fig. S11   | `extra_point.m`                     | `lme_hemisphere.R`             |
-| Fig. S14B-D           | `extra_point.m`                     | `lme_nuclei.R`                 |
 
 
 ## Files at a glance
@@ -51,10 +46,6 @@ This repository contains eight MATLAB functions and R scripts used in the connec
 
 * **conditional_decode_shuffle.m** — Performs label-shuffling permutation tests for time-resolved condition decoding, generating the corresponding decoding null distributions.
 
-* **conditional_LOSO_decode.m** — Performs participant-level leave-one-subject-out decoding, with statistical significance assessed using label-shuffling permutation tests.
-* 
 * **subregional_decode_time_windows.m** — Performs time-resolved SVM decoding between lateral and medial amygdala contacts using leave-one-contact-out cross-validation. In each fold, one contact is retained for testing and all remaining contacts are used for training, with PCA fitted exclusively to the training data.
 
 * **subregional_decode_shuffle.m** —  Label-shuffling permutation analysis for time-resolved subregional decoding using leave-one-contact-out cross-validation.
-
-* **subregional_LOSO_decode.m** —  Fixed-window lateral-versus-medial amygdala decoding using leave-one-subject-out cross-validation and within-subject label permutation.
